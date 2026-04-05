@@ -1,0 +1,68 @@
+[
+  {
+    "id": "101234567",
+    "title": "Fleet Foxes",
+    "datetime": "2026-04-20T19:30:00",
+    "description": "An evening with Fleet Foxes",
+    "venue": {
+      "name": "The Showbox",
+      "city": "Seattle",
+      "region": "WA",
+      "country": "United States",
+      "latitude": "47.6082",
+      "longitude": "-122.3401",
+      "street_address": "1426 1st Ave"
+    },
+    "lineup": ["Fleet Foxes", "Grizzly Bear"],
+    "offers": [
+      { "type": "Tickets", "url": "https://bandsintown.com/tickets/101234567", "status": "available" }
+    ],
+    "artist": {
+      "name": "Fleet Foxes",
+      "thumb_url": "https://photos.bandsintown.com/thumb/fleet-foxes.jpg",
+      "image_url": "https://photos.bandsintown.com/large/fleet-foxes.jpg",
+      "url": "https://bandsintown.com/fleet-foxes"
+    },
+    "url": "https://bandsintown.com/e/101234567"
+  },
+  {
+    "id": "101234568",
+    "title": "",
+    "datetime": "2026-04-22T20:00:00",
+    "venue": {
+      "name": "Neumos",
+      "city": "Seattle",
+      "region": "WA",
+      "country": "United States",
+      "latitude": "47.6145",
+      "longitude": "-122.3186"
+    },
+    "lineup": [],
+    "offers": [],
+    "artist": {
+      "name": "Car Seat Headrest",
+      "thumb_url": "https://photos.bandsintown.com/thumb/csh.jpg"
+    }
+  },
+  {
+    "id": "101234569",
+    "title": "Mystery Show",
+    "datetime": "2026-04-25T21:00:00",
+    "venue": {
+      "name": "The Crocodile",
+      "city": "Seattle",
+      "region": "WA",
+      "country": "United States",
+      "latitude": "invalid",
+      "longitude": "also-invalid"
+    },
+    "lineup": ["Band A", "Band B", "Band C"],
+    "offers": [
+      { "type": "Tickets", "url": "https://bandsintown.com/tickets/101234569", "status": "available" },
+      { "type": "VIP", "url": "https://bandsintown.com/vip/101234569", "status": "sold_out" }
+    ],
+    "artist": {
+      "name": "Band A"
+    }
+  }
+]

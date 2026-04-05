@@ -1,0 +1,109 @@
+{
+  "data": [
+    {
+      "id": "abc123",
+      "name": "Alvvays with Slow Pulp",
+      "date": "2026-04-15T03:00:00Z",
+      "date_end": "2026-04-15T06:00:00Z",
+      "timezone": "America/Los_Angeles",
+      "venue": "The Sunset Tavern",
+      "venues": [{ "name": "The Sunset Tavern", "id": 10639 }],
+      "artists": ["Alvvays", "Slow Pulp"],
+      "detailed_artists": [
+        { "name": "Alvvays", "headliner": true, "image_url": "https://dice.fm/images/alvvays.jpg" },
+        { "name": "Slow Pulp", "headliner": false }
+      ],
+      "description": "<p>An incredible night of indie pop</p>",
+      "raw_description": "An incredible night of indie pop",
+      "status": "published",
+      "sold_out": false,
+      "ticket_types": [
+        {
+          "id": "tt1",
+          "name": "General Admission",
+          "price": { "face_value": 2500, "total": 2850, "currency": "USD" },
+          "sold_out": false
+        },
+        {
+          "id": "tt2",
+          "name": "VIP",
+          "price": { "face_value": 5000, "total": 5500, "currency": "USD" },
+          "sold_out": false
+        }
+      ],
+      "url": "https://dice.fm/event/abc123-alvvays",
+      "age_limit": "21+",
+      "location": "Seattle, WA",
+      "images": [{ "url": "https://dice.fm/images/alvvays-event.jpg", "width": 800, "height": 600 }],
+      "genre_tags": ["indie", "dream pop"]
+    },
+    {
+      "id": "def456",
+      "name": "Local Showcase Night",
+      "date": "2026-04-20T02:30:00Z",
+      "timezone": "America/Los_Angeles",
+      "venue": "The Sunset Tavern",
+      "artists": [],
+      "detailed_artists": [],
+      "raw_description": "A night of local bands",
+      "status": "published",
+      "sold_out": false,
+      "ticket_types": [
+        {
+          "id": "tt3",
+          "name": "Door",
+          "price": { "face_value": 1000, "total": 1000, "currency": "USD" },
+          "sold_out": false
+        }
+      ],
+      "url": "https://dice.fm/event/def456-local-showcase",
+      "age_limit": "21+",
+      "images": []
+    },
+    {
+      "id": "ghi789",
+      "name": "Sold Out Show",
+      "date": "2026-05-01T03:00:00Z",
+      "timezone": "America/Los_Angeles",
+      "venue": "",
+      "venues": [{ "name": "The Vera Project", "id": 12011 }],
+      "detailed_artists": [
+        { "name": "Big Thief", "headliner": true }
+      ],
+      "status": "published",
+      "sold_out": true,
+      "ticket_types": [
+        {
+          "id": "tt4",
+          "name": "GA",
+          "price": { "face_value": 3657, "total": 4000, "currency": "USD" },
+          "sold_out": true
+        }
+      ],
+      "url": "https://dice.fm/event/ghi789-sold-out",
+      "event_images": {
+        "square": { "url": "https://dice.fm/images/bigthief-sq.jpg", "width": 400, "height": 400 }
+      }
+    },
+    {
+      "id": "invalid1",
+      "name": "",
+      "date": "2026-05-10T03:00:00Z",
+      "timezone": "America/Los_Angeles",
+      "venue": "The Sunset Tavern",
+      "url": "https://dice.fm/event/invalid1"
+    },
+    {
+      "id": "invalid2",
+      "name": "Missing URL Event",
+      "date": "2026-05-10T03:00:00Z",
+      "timezone": "America/Los_Angeles",
+      "venue": "The Sunset Tavern",
+      "url": ""
+    }
+  ],
+  "links": {
+    "self": "https://partners-endpoint.dice.fm/api/v2/events?page[number]=1",
+    "next": null
+  }
+}

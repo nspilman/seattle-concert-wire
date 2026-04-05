@@ -1,0 +1,16 @@
+node_modules
+dist
+*.db
+*.sqlite
+.env
+.env.local
+coverage
+artifacts
+logs
+.claude
+diffs
+screenshots
+generated_imgs
+.git
+.DS_Store
+web/node_modules

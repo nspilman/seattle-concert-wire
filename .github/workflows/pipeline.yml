@@ -1,0 +1,71 @@
+name: Pipeline
+
+on:
+  schedule:
+    # 8am Pacific (UTC-7 summer / UTC-8 winter)
+    - cron: "0 15 * * *"
+    # 4pm Pacific
+    - cron: "0 23 * * *"
+  workflow_dispatch:
+
+jobs:
+  scrape-and-post:
+    runs-on: ubuntu-latest
+    env:
+      TURSO_DATABASE_URL: ${{ secrets.TURSO_DATABASE_URL }}
+      TURSO_AUTH_TOKEN: ${{ secrets.TURSO_AUTH_TOKEN }}
+      OTEL_EXPORTER_OTLP_ENDPOINT: ${{ secrets.OTEL_EXPORTER_OTLP_ENDPOINT }}
+      OTEL_EXPORTER_OTLP_HEADERS: ${{ secrets.OTEL_EXPORTER_OTLP_HEADERS }}
+      OTEL_SERVICE_NAME: seattle-shows-pipeline
+      BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
+      BSKY_PASSWORD: ${{ secrets.BSKY_PASSWORD }}
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - run: npm ci
+
+      - name: Run pipeline
+        run: npx tsx src/index.ts run
+
+      - name: Post to Bluesky
+        run: npx tsx src/run-post.ts --live
+
+      - name: Source health check
+        run: |
+          npx tsx -e "
+            const { loadConfig } = require('./src/utils/config');
+            const { createClient } = require('@libsql/client');
+            const config = loadConfig();
+            const client = createClient({
+              url: config.turso.databaseUrl,
+              authToken: config.turso.authToken,
+            });
+            (async () => {
+              const result = await client.execute(
+                'SELECT sr.source_name, sr.event_count FROM source_runs sr ' +
+                'JOIN pipeline_runs pr ON sr.pipeline_run_id = pr.id ' +
+                'WHERE pr.id = (SELECT MAX(id) FROM pipeline_runs) ' +
+                'ORDER BY sr.source_name'
+              );
+              let hasZero = false;
+              for (const row of result.rows) {
+                const count = row.event_count;
+                const name = row.source_name;
+                if (count === 0) {
+                  console.log('::warning::Source ' + name + ' returned 0 events');
+                  hasZero = true;
+                } else {
+                  console.log('  ' + name + ': ' + count + ' events');
+                }
+              }
+              if (hasZero) {
+                console.log('::warning::One or more sources returned 0 events');
+              }
+            })();
+          "

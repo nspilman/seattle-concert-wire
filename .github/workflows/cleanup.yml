@@ -1,0 +1,61 @@
+name: Cleanup
+
+on:
+  schedule:
+    # Sunday 6am UTC
+    - cron: "0 6 * * 0"
+  workflow_dispatch:
+
+jobs:
+  housekeeping:
+    runs-on: ubuntu-latest
+    env:
+      TURSO_DATABASE_URL: ${{ secrets.TURSO_DATABASE_URL }}
+      TURSO_AUTH_TOKEN: ${{ secrets.TURSO_AUTH_TOKEN }}
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - run: npm ci
+
+      - name: Delete old pipeline and source runs (>30 days)
+        run: |
+          npx tsx -e "
+            const { loadConfig } = require('./src/utils/config');
+            const { createClient } = require('@libsql/client');
+            const config = loadConfig();
+            const client = createClient({
+              url: config.turso.databaseUrl,
+              authToken: config.turso.authToken,
+            });
+            (async () => {
+              const cutoff30 = new Date(Date.now() - 30 * 24 * 60 * 60 * 1000).toISOString();
+              const cutoff90 = new Date(Date.now() - 90 * 24 * 60 * 60 * 1000).toISOString();
+
+              // Delete source_runs for old pipeline_runs
+              const sr = await client.execute({
+                sql: 'DELETE FROM source_runs WHERE pipeline_run_id IN (SELECT id FROM pipeline_runs WHERE started_at < ?)',
+                args: [cutoff30],
+              });
+              console.log('Deleted ' + sr.rowsAffected + ' source_runs older than 30 days');
+
+              // Delete old pipeline_runs
+              const pr = await client.execute({
+                sql: 'DELETE FROM pipeline_runs WHERE started_at < ?',
+                args: [cutoff30],
+              });
+              console.log('Deleted ' + pr.rowsAffected + ' pipeline_runs older than 30 days');
+
+              // Delete old bsky_posts
+              const bp = await client.execute({
+                sql: 'DELETE FROM bsky_posts WHERE posted_at < ?',
+                args: [cutoff90],
+              });
+              console.log('Deleted ' + bp.rowsAffected + ' bsky_posts older than 90 days');
+            })();
+          "

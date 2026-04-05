@@ -1,0 +1,400 @@
+{
+  "_embedded": {
+    "events": [
+      {
+        "name": "Nighthawk Radio with Special Guests",
+        "type": "event",
+        "id": "G5vzZ4kD2mQoP",
+        "test": false,
+        "url": "https://www.ticketmaster.com/nighthawk-radio-with-special-guests-seattle-washington-04-18-2026/event/G5vzZ4kD2mQoP",
+        "locale": "en-us",
+        "images": [
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/a/1a2/nighthawk-radio-16_9.jpg",
+            "width": 1024,
+            "height": 576,
+            "fallback": false
+          },
+          {
+            "ratio": "3_2",
+            "url": "https://s1.ticketm.net/dam/a/1a2/nighthawk-radio-3_2.jpg",
+            "width": 640,
+            "height": 427,
+            "fallback": false
+          }
+        ],
+        "sales": {
+          "public": {
+            "startDateTime": "2026-02-15T18:00:00Z",
+            "startTBD": false,
+            "startTBA": false,
+            "endDateTime": "2026-04-18T03:00:00Z"
+          }
+        },
+        "dates": {
+          "start": {
+            "localDate": "2026-04-18",
+            "localTime": "20:00:00",
+            "dateTime": "2026-04-19T03:00:00Z",
+            "dateTBD": false,
+            "dateTBA": false,
+            "timeTBA": false,
+            "noSpecificTime": false
+          },
+          "timezone": "America/Los_Angeles",
+          "status": {
+            "code": "onsale"
+          },
+          "spanMultipleDays": false
+        },
+        "classifications": [
+          {
+            "primary": true,
+            "segment": { "id": "KZFzniwnSyZfZ7v7nJ", "name": "Music" },
+            "genre": { "id": "KnvZfZ7vAeA", "name": "Rock" },
+            "subGenre": { "id": "KZazBEonSMnZfZ7v6F1", "name": "Alternative Rock" },
+            "type": { "id": "KZAyXgnZfZ7v7nI", "name": "Undefined" },
+            "subType": { "id": "KZFzBErXgnZfZ7v7lJ", "name": "Undefined" },
+            "family": false
+          }
+        ],
+        "priceRanges": [
+          {
+            "type": "standard",
+            "currency": "USD",
+            "min": 18.0,
+            "max": 25.0
+          }
+        ],
+        "_embedded": {
+          "venues": [
+            {
+              "name": "The Crocodile",
+              "type": "venue",
+              "id": "KovZpZAJledA",
+              "test": false,
+              "url": "https://www.ticketmaster.com/the-crocodile-tickets-seattle/venue/KovZpZAJledA",
+              "locale": "en-us",
+              "postalCode": "98121",
+              "timezone": "America/Los_Angeles",
+              "city": {
+                "name": "Seattle"
+              },
+              "state": {
+                "name": "Washington",
+                "stateCode": "WA"
+              },
+              "country": {
+                "name": "United States Of America",
+                "countryCode": "US"
+              },
+              "address": {
+                "line1": "2505 1st Ave"
+              },
+              "location": {
+                "longitude": "-122.3474",
+                "latitude": "47.6131"
+              },
+              "markets": [
+                { "name": "Seattle", "id": "11" }
+              ],
+              "upcomingEvents": {
+                "_total": 42,
+                "ticketmaster": 42
+              }
+            }
+          ],
+          "attractions": [
+            {
+              "name": "Nighthawk Radio",
+              "type": "attraction",
+              "id": "K8vZ9174beV",
+              "test": false,
+              "url": "https://www.ticketmaster.com/nighthawk-radio-tickets/artist/K8vZ9174beV",
+              "locale": "en-us",
+              "classifications": [
+                {
+                  "primary": true,
+                  "segment": { "id": "KZFzniwnSyZfZ7v7nJ", "name": "Music" },
+                  "genre": { "id": "KnvZfZ7vAeA", "name": "Rock" },
+                  "subGenre": { "id": "KZazBEonSMnZfZ7v6F1", "name": "Alternative Rock" }
+                }
+              ],
+              "upcomingEvents": { "_total": 5, "ticketmaster": 5 }
+            }
+          ]
+        }
+      },
+      {
+        "name": "Glass Castles / Lunar Moth / Serif",
+        "type": "event",
+        "id": "Z7r9jZ1AdJ6xK",
+        "test": false,
+        "url": "https://www.ticketmaster.com/glass-castles-lunar-moth-serif-seattle-washington-05-02-2026/event/Z7r9jZ1AdJ6xK",
+        "locale": "en-us",
+        "images": [
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/a/3b7/glass-castles-16_9.jpg",
+            "width": 1024,
+            "height": 576,
+            "fallback": false
+          }
+        ],
+        "sales": {
+          "public": {
+            "startDateTime": "2026-03-01T18:00:00Z",
+            "startTBD": false,
+            "startTBA": false,
+            "endDateTime": "2026-05-03T03:00:00Z"
+          }
+        },
+        "dates": {
+          "start": {
+            "localDate": "2026-05-02",
+            "localTime": "21:00:00",
+            "dateTime": "2026-05-03T04:00:00Z",
+            "dateTBD": false,
+            "dateTBA": false,
+            "timeTBA": false,
+            "noSpecificTime": false
+          },
+          "timezone": "America/Los_Angeles",
+          "status": {
+            "code": "onsale"
+          },
+          "spanMultipleDays": false
+        },
+        "classifications": [
+          {
+            "primary": true,
+            "segment": { "id": "KZFzniwnSyZfZ7v7nJ", "name": "Music" },
+            "genre": { "id": "KnvZfZ7vAev", "name": "Pop" },
+            "subGenre": { "id": "KZazBEonSMnZfZ7vk1E", "name": "Indie Pop" },
+            "type": { "id": "KZAyXgnZfZ7v7nI", "name": "Undefined" },
+            "subType": { "id": "KZFzBErXgnZfZ7v7lJ", "name": "Undefined" },
+            "family": false
+          }
+        ],
+        "_embedded": {
+          "venues": [
+            {
+              "name": "The Crocodile",
+              "type": "venue",
+              "id": "KovZpZAJledA",
+              "test": false,
+              "url": "https://www.ticketmaster.com/the-crocodile-tickets-seattle/venue/KovZpZAJledA",
+              "locale": "en-us",
+              "postalCode": "98121",
+              "timezone": "America/Los_Angeles",
+              "city": {
+                "name": "Seattle"
+              },
+              "state": {
+                "name": "Washington",
+                "stateCode": "WA"
+              },
+              "country": {
+                "name": "United States Of America",
+                "countryCode": "US"
+              },
+              "address": {
+                "line1": "2505 1st Ave"
+              },
+              "location": {
+                "longitude": "-122.3474",
+                "latitude": "47.6131"
+              }
+            }
+          ],
+          "attractions": [
+            {
+              "name": "Glass Castles",
+              "type": "attraction",
+              "id": "K8vZ917oZe7",
+              "test": false,
+              "url": "https://www.ticketmaster.com/glass-castles-tickets/artist/K8vZ917oZe7",
+              "locale": "en-us",
+              "classifications": [
+                {
+                  "primary": true,
+                  "segment": { "id": "KZFzniwnSyZfZ7v7nJ", "name": "Music" },
+                  "genre": { "id": "KnvZfZ7vAev", "name": "Pop" },
+                  "subGenre": { "id": "KZazBEonSMnZfZ7vk1E", "name": "Indie Pop" }
+                }
+              ],
+              "upcomingEvents": { "_total": 3, "ticketmaster": 3 }
+            },
+            {
+              "name": "Lunar Moth",
+              "type": "attraction",
+              "id": "K8vZ917pAd1",
+              "test": false,
+              "url": "https://www.ticketmaster.com/lunar-moth-tickets/artist/K8vZ917pAd1",
+              "locale": "en-us",
+              "classifications": [
+                {
+                  "primary": true,
+                  "segment": { "id": "KZFzniwnSyZfZ7v7nJ", "name": "Music" },
+                  "genre": { "id": "KnvZfZ7vAev", "name": "Pop" },
+                  "subGenre": { "id": "KZazBEonSMnZfZ7vk1E", "name": "Indie Pop" }
+                }
+              ],
+              "upcomingEvents": { "_total": 2, "ticketmaster": 2 }
+            },
+            {
+              "name": "Serif",
+              "type": "attraction",
+              "id": "K8vZ917qRf3",
+              "test": false,
+              "url": "https://www.ticketmaster.com/serif-tickets/artist/K8vZ917qRf3",
+              "locale": "en-us",
+              "classifications": [
+                {
+                  "primary": true,
+                  "segment": { "id": "KZFzniwnSyZfZ7v7nJ", "name": "Music" },
+                  "genre": { "id": "KnvZfZ7vAev", "name": "Pop" },
+                  "subGenre": { "id": "KZazBEonSMnZfZ7vk1E", "name": "Indie Pop" }
+                }
+              ],
+              "upcomingEvents": { "_total": 1, "ticketmaster": 1 }
+            }
+          ]
+        }
+      },
+      {
+        "name": "Devour the Day",
+        "type": "event",
+        "id": "vvG1HZ4pnRtSmq",
+        "test": false,
+        "url": "https://www.ticketmaster.com/devour-the-day-seattle-washington-05-15-2026/event/vvG1HZ4pnRtSmq",
+        "locale": "en-us",
+        "images": [
+          {
+            "ratio": "16_9",
+            "url": "https://s1.ticketm.net/dam/a/c49/devour-the-day-16_9.jpg",
+            "width": 1024,
+            "height": 576,
+            "fallback": false
+          },
+          {
+            "ratio": "4_3",
+            "url": "https://s1.ticketm.net/dam/a/c49/devour-the-day-4_3.jpg",
+            "width": 305,
+            "height": 225,
+            "fallback": false
+          }
+        ],
+        "sales": {
+          "public": {
+            "startDateTime": "2026-03-10T18:00:00Z",
+            "startTBD": false,
+            "startTBA": false,
+            "endDateTime": "2026-05-16T03:00:00Z"
+          }
+        },
+        "dates": {
+          "start": {
+            "localDate": "2026-05-15",
+            "localTime": "19:30:00",
+            "dateTime": "2026-05-16T02:30:00Z",
+            "dateTBD": false,
+            "dateTBA": false,
+            "timeTBA": false,
+            "noSpecificTime": false
+          },
+          "timezone": "America/Los_Angeles",
+          "status": {
+            "code": "cancelled"
+          },
+          "spanMultipleDays": false
+        },
+        "classifications": [
+          {
+            "primary": true,
+            "segment": { "id": "KZFzniwnSyZfZ7v7nJ", "name": "Music" },
+            "genre": { "id": "KnvZfZ7vAeA", "name": "Rock" },
+            "subGenre": { "id": "KZazBEonSMnZfZ7vkdA", "name": "Hard Rock" },
+            "type": { "id": "KZAyXgnZfZ7v7nI", "name": "Undefined" },
+            "subType": { "id": "KZFzBErXgnZfZ7v7lJ", "name": "Undefined" },
+            "family": false
+          }
+        ],
+        "priceRanges": [
+          {
+            "type": "standard",
+            "currency": "USD",
+            "min": 22.0,
+            "max": 35.0
+          }
+        ],
+        "_embedded": {
+          "venues": [
+            {
+              "name": "The Crocodile",
+              "type": "venue",
+              "id": "KovZpZAJledA",
+              "test": false,
+              "url": "https://www.ticketmaster.com/the-crocodile-tickets-seattle/venue/KovZpZAJledA",
+              "locale": "en-us",
+              "postalCode": "98121",
+              "timezone": "America/Los_Angeles",
+              "city": {
+                "name": "Seattle"
+              },
+              "state": {
+                "name": "Washington",
+                "stateCode": "WA"
+              },
+              "country": {
+                "name": "United States Of America",
+                "countryCode": "US"
+              },
+              "address": {
+                "line1": "2505 1st Ave"
+              },
+              "location": {
+                "longitude": "-122.3474",
+                "latitude": "47.6131"
+              }
+            }
+          ],
+          "attractions": [
+            {
+              "name": "Devour the Day",
+              "type": "attraction",
+              "id": "K8vZ9171obf",
+              "test": false,
+              "url": "https://www.ticketmaster.com/devour-the-day-tickets/artist/K8vZ9171obf",
+              "locale": "en-us",
+              "classifications": [
+                {
+                  "primary": true,
+                  "segment": { "id": "KZFzniwnSyZfZ7v7nJ", "name": "Music" },
+                  "genre": { "id": "KnvZfZ7vAeA", "name": "Rock" },
+                  "subGenre": { "id": "KZazBEonSMnZfZ7vkdA", "name": "Hard Rock" }
+                }
+              ],
+              "upcomingEvents": { "_total": 8, "ticketmaster": 8 }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "_links": {
+    "self": {
+      "href": "/discovery/v2/events.json?venueId=KovZpZAJledA&size=20&page=0"
+    },
+    "next": {
+      "href": "/discovery/v2/events.json?venueId=KovZpZAJledA&size=20&page=1"
+    }
+  },
+  "page": {
+    "size": 20,
+    "totalElements": 3,
+    "totalPages": 1,
+    "number": 0
+  }
+}

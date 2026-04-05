@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1774193794088,
+      "tag": "0000_dazzling_jackal",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1774204453175,
+      "tag": "0001_lethal_iron_monger",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1774243673609,
+      "tag": "0002_overjoyed_nitro",
+      "breakpoints": true
+    }
+  ]
+}

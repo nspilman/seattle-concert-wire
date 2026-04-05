@@ -1,0 +1,108 @@
+{
+  "kind": "calendar#events",
+  "summary": "Blue Moon Tavern Events",
+  "timeZone": "America/Los_Angeles",
+  "items": [
+    {
+      "id": "evt001",
+      "status": "confirmed",
+      "summary": "The Warlocks, Dead Meadow",
+      "description": "<p>Psychedelic rock double bill!</p><br><a href=\"https://tickets.example.com\">Get tickets</a>",
+      "htmlLink": "https://www.google.com/calendar/event?eid=evt001",
+      "start": { "dateTime": "2026-04-18T21:00:00-07:00" },
+      "end": { "dateTime": "2026-04-19T01:00:00-07:00" }
+    },
+    {
+      "id": "evt002",
+      "status": "confirmed",
+      "summary": "Hound & The Fury w/ Night Blooms",
+      "description": "Garage rock and shoegaze",
+      "htmlLink": "https://www.google.com/calendar/event?eid=evt002",
+      "start": { "dateTime": "2026-04-25T20:00:00-07:00" },
+      "end": { "dateTime": "2026-04-26T00:00:00-07:00" }
+    },
+    {
+      "id": "evt003",
+      "status": "confirmed",
+      "summary": "Moon Duo with Mazes, Soft Kill",
+      "description": null,
+      "htmlLink": "https://www.google.com/calendar/event?eid=evt003",
+      "start": { "dateTime": "2026-05-02T21:00:00-07:00" },
+      "end": { "dateTime": "2026-05-03T01:00:00-07:00" }
+    },
+    {
+      "id": "evt004_recurring",
+      "status": "confirmed",
+      "summary": "Karaoke Night",
+      "description": "Weekly karaoke every Tuesday!",
+      "htmlLink": "https://www.google.com/calendar/event?eid=evt004",
+      "start": { "dateTime": "2026-04-15T20:00:00-07:00" },
+      "end": { "dateTime": "2026-04-15T23:00:00-07:00" },
+      "recurringEventId": "evt004_base"
+    },
+    {
+      "id": "evt005_recurring",
+      "status": "confirmed",
+      "summary": "Open Mic Night",
+      "description": "Sign up at the bar",
+      "htmlLink": "https://www.google.com/calendar/event?eid=evt005",
+      "start": { "dateTime": "2026-04-16T19:00:00-07:00" },
+      "end": { "dateTime": "2026-04-16T22:00:00-07:00" },
+      "recurringEventId": "evt005_base"
+    },
+    {
+      "id": "evt006_recurring",
+      "status": "confirmed",
+      "summary": "Art & Crafts Social",
+      "description": "Bring your projects!",
+      "htmlLink": "https://www.google.com/calendar/event?eid=evt006",
+      "start": { "dateTime": "2026-04-17T18:00:00-07:00" },
+      "end": { "dateTime": "2026-04-17T21:00:00-07:00" },
+      "recurringEventId": "evt006_base"
+    },
+    {
+      "id": "evt007_recurring",
+      "status": "confirmed",
+      "summary": "Bingo with DJ Spinmaster",
+      "description": "Prizes every round",
+      "htmlLink": "https://www.google.com/calendar/event?eid=evt007",
+      "start": { "dateTime": "2026-04-18T18:00:00-07:00" },
+      "end": { "dateTime": "2026-04-18T20:00:00-07:00" },
+      "recurringEventId": "evt007_base"
+    },
+    {
+      "id": "evt008_cancelled",
+      "status": "cancelled",
+      "summary": "Cancelled Band Show",
+      "htmlLink": "https://www.google.com/calendar/event?eid=evt008",
+      "start": { "dateTime": "2026-04-20T21:00:00-07:00" },
+      "end": { "dateTime": "2026-04-21T01:00:00-07:00" }
+    },
+    {
+      "id": "evt009_allday",
+      "status": "confirmed",
+      "summary": "Blue Moon Music Festival",
+      "description": "All day event with multiple stages",
+      "htmlLink": "https://www.google.com/calendar/event?eid=evt009",
+      "start": { "date": "2026-05-10" },
+      "end": { "date": "2026-05-11" }
+    },
+    {
+      "id": "evt010_nosummary",
+      "status": "confirmed",
+      "htmlLink": "https://www.google.com/calendar/event?eid=evt010",
+      "start": { "dateTime": "2026-05-15T20:00:00-07:00" },
+      "end": { "dateTime": "2026-05-15T23:00:00-07:00" }
+    },
+    {
+      "id": "evt011",
+      "status": "confirmed",
+      "summary": "Sleater-Kinney",
+      "description": "<b>Riot grrrl legends!</b> &amp; special guests. Doors at 7pm. $25 advance &mdash; <i>21+</i>",
+      "htmlLink": "https://www.google.com/calendar/event?eid=evt011",
+      "start": { "dateTime": "2026-05-20T20:00:00-07:00" },
+      "end": { "dateTime": "2026-05-21T00:00:00-07:00" }
+    }
+  ],
+  "nextPageToken": null
+}
